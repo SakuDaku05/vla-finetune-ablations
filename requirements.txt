@@ -1,0 +1,2 @@
+modal
+matplotlib   # only for scripts/make_figures.py
